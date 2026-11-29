@@ -1,0 +1,65 @@
+[
+  {
+    "name": "veg member caps the whole group",
+    "memories": {
+      "aman": [{"text": "Vegetarian", "category": "food", "key": "diet"}],
+      "riya": [{"text": "Wants a proper dinner, not snacks", "category": "food"}]
+    },
+    "request": {"group": ["aman", "riya"], "ask": "dinner on Friday after work"},
+    "expect_tags": ["dinner", "vegetarian", "north indian", "asian"]
+  },
+  {
+    "name": "tight budget",
+    "memories": {
+      "kabir": [{"text": "Can spend up to 400 per person this month", "category": "budget", "key": "max_budget"}],
+      "neha": [{"text": "Likes quiet places", "category": "other"}]
+    },
+    "request": {"group": ["kabir", "neha"], "ask": "somewhere to hang out and talk"},
+    "expect_tags": ["chill", "free", "cheap", "walk", "chai"]
+  },
+  {
+    "name": "games group",
+    "memories": {
+      "riya": [{"text": "Loves board games and puzzles", "category": "activity"}],
+      "dev": [{"text": "Gets bored at plain dinners", "category": "activity"}]
+    },
+    "request": {"group": ["riya", "dev"], "ask": "something with games for six friends"},
+    "expect_tags": ["board games", "games", "escape room", "quiz", "bowling"]
+  },
+  {
+    "name": "weekend creative plan",
+    "memories": {
+      "sana": [{"text": "Into art and making things with her hands", "category": "activity"}]
+    },
+    "request": {"group": ["sana"], "ask": "a creative workshop this weekend", "day": "Saturday"},
+    "expect_tags": ["workshop", "pottery", "drawing", "creative"]
+  },
+  {
+    "name": "changed preference wins",
+    "memories": {
+      "arjun": [
+        {"text": "Vegetarian", "category": "food", "key": "diet"},
+        {"text": "Eats everything now, including meat", "category": "food", "key": "diet"}
+      ]
+    },
+    "request": {"group": ["arjun"], "ask": "bbq and beer night"},
+    "expect_tags": ["bbq", "beer", "grill"]
+  },
+  {
+    "name": "closed day trap",
+    "memories": {
+      "meera": [{"text": "Loves trivia nights", "category": "activity"}]
+    },
+    "request": {"group": ["meera"], "ask": "quiz or trivia night", "day": "Saturday"},
+    "expect_tags": ["games", "nightlife", "comedy", "standup", "karaoke", "quiz"]
+  },
+  {
+    "name": "early morning outdoors",
+    "memories": {
+      "ishaan": [{"text": "Morning person, likes being outside", "category": "time"}],
+      "tara": [{"text": "Can spend up to 300 per person", "category": "budget", "key": "max_budget"}]
+    },
+    "request": {"group": ["ishaan", "tara"], "ask": "something outdoors on Sunday morning", "day": "Sunday"},
+    "expect_tags": ["outdoors", "morning", "walk", "market"]
+  }
+]

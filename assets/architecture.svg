@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" font-family="Inter, DM Sans, Segoe UI, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0b1c"/><stop offset="1" stop-color="#071416"/>
+    </linearGradient>
+    <linearGradient id="hl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#00d4c6"/>
+    </linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#8d8aa6"/>
+    </marker>
+    <style>
+      .box { fill: rgba(255,255,255,0.05); stroke: rgba(255,255,255,0.16); stroke-width: 1.2; }
+      .t { fill: #ecebf5; font-size: 15px; font-weight: 700; }
+      .s { fill: #a9a6c2; font-size: 12px; }
+      .l { stroke: #8d8aa6; stroke-width: 1.6; fill: none; marker-end: url(#ar); }
+      .d { stroke: #ff6b6b; stroke-width: 1.6; fill: none; stroke-dasharray: 5 4; marker-end: url(#ar); }
+      .k { fill: #8d8aa6; font-size: 11px; }
+    </style>
+  </defs>
+  <rect width="960" height="430" rx="18" fill="url(#bg)"/>
+  <text x="32" y="44" class="t" font-size="18">How Huddle plans a meetup</text>
+
+  <rect x="32" y="80" width="170" height="74" rx="12" class="box"/>
+  <text x="48" y="108" class="t">Plan request</text>
+  <text x="48" y="128" class="s">group + what they want</text>
+  <text x="48" y="144" class="s">+ optional day</text>
+
+  <rect x="32" y="200" width="170" height="92" rx="12" class="box"/>
+  <text x="48" y="228" class="t">Memory (SQLite)</text>
+  <text x="48" y="248" class="s">per user, keyed slots</text>
+  <text x="48" y="264" class="s">new diet replaces old</text>
+  <text x="48" y="280" class="s">capped at 50 per user</text>
+
+  <rect x="32" y="320" width="170" height="74" rx="12" class="box"/>
+  <text x="48" y="348" class="t">Venue search</text>
+  <text x="48" y="368" class="s">embeddings + filters</text>
+  <text x="48" y="384" class="s">(RAG over venues)</text>
+
+  <rect x="258" y="170" width="200" height="150" rx="14" class="box"/>
+  <text x="276" y="198" class="t">Context builder</text>
+  <text x="276" y="220" class="s">hard limits worked out in code</text>
+  <text x="276" y="238" class="s">(lowest budget, veg, open day)</text>
+  <text x="276" y="258" class="s">top memories for this ask</text>
+  <text x="276" y="276" class="s">pre-filtered venues</text>
+  <text x="276" y="300" class="s">fits a token budget</text>
+
+  <rect x="514" y="150" width="200" height="190" rx="14" fill="rgba(124,92,255,0.12)" stroke="url(#hl)" stroke-width="2"/>
+  <text x="532" y="180" class="t">Claude agent loop</text>
+  <text x="532" y="202" class="s">max 5 steps</text>
+  <rect x="532" y="216" width="164" height="26" rx="7" class="box"/>
+  <text x="544" y="234" class="s">search_venues</text>
+  <rect x="532" y="250" width="164" height="26" rx="7" class="box"/>
+  <text x="544" y="268" class="s">get_member_memory</text>
+  <rect x="532" y="284" width="164" height="26" rx="7" fill="rgba(0,212,198,0.14)" stroke="#00d4c6"/>
+  <text x="544" y="302" class="s" fill="#00d4c6">submit_plan (schema)</text>
+  <text x="532" y="328" class="k">last step forces submit_plan</text>
+
+  <rect x="770" y="150" width="160" height="96" rx="14" class="box"/>
+  <text x="786" y="178" class="t">Plan checks</text>
+  <text x="786" y="198" class="s">real venue? in budget?</text>
+  <text x="786" y="214" class="s">veg? open that day?</text>
+  <text x="786" y="230" class="s">no duplicates?</text>
+
+  <rect x="770" y="280" width="160" height="74" rx="14" fill="rgba(62,224,143,0.1)" stroke="#3ee08f"/>
+  <text x="786" y="308" class="t">Plan + fit</text>
+  <text x="786" y="328" class="s">per-member score</text>
+  <text x="786" y="344" class="s">reasons and concerns</text>
+
+  <rect x="514" y="372" width="200" height="40" rx="10" fill="rgba(255,107,107,0.08)" stroke="#ff6b6b"/>
+  <text x="530" y="397" class="s" fill="#ffb3b3">fallback: plan from search alone</text>
+
+  <path d="M202 117 H230 V215 H258" class="l"/>
+  <path d="M202 246 H258" class="l"/>
+  <path d="M202 357 H230 V285 H258" class="l"/>
+  <path d="M458 245 H514" class="l"/>
+  <path d="M714 198 H770" class="l"/>
+  <path d="M850 246 V280" class="l"/>
+  <path d="M830 150 C830 104 640 104 640 148" class="d"/>
+  <text x="676" y="102" class="k" fill="#ff9b9b">errors sent back once</text>
+  <path d="M770 236 H742 V392 H716" class="d"/>
+  <text x="734" y="362" class="k" fill="#ff9b9b" text-anchor="end">still failing</text>
+</svg>

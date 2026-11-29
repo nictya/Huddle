@@ -1,0 +1,6 @@
+__pycache__/
+*.db
+.env
+.venv/
+evals/last_run.json
+.pytest_cache/
